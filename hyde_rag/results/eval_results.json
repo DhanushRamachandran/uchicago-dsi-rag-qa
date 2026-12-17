@@ -1,0 +1,50 @@
+[
+  {
+    "question": "What are the core courses in the MS in Applied Data Science program?",
+    "answer": "The Master's in Applied Data Science program requires students to complete 6 core courses. These core courses are designed to help students build their theoretical data science knowledge and apply this theory to real-world business problems. The context does not provide specific names or detailed descriptions of these 6 core courses, only that they are integral to the program and focus on foundational data science knowledge and its application.",
+    "hypothetical": "In a Master of Science in Applied Data Science program, students typically encounter a core curriculum designed to build a strong foundational knowledge in both theoretical and practical aspects of data science. Essential courses often include \"Data Structures and Algorithms\" which emphasizes efficient data manipulation and computational problem solving, \"Statistics for Data Science\" offering a deep dive into statistical methods and probability crucial for data analysis, and \"Machine Learning\", where students learn algorithms and techniques to create predictive models. Additionally, programs generally require \"Database Management Systems\" to equip students with skills to handle and query large datasets effectively, and \"Data Visualization\" where techniques for translating complex quantitative findings into understandable visual formats are taught. These foundational courses are standard across most programs, aimed at equipping students with a comprehensive toolkit to tackle real-world data science challenges.",
+    "chunks_retrieved": 20,
+    "reference_answer": "The core courses in the MS in Applied Data Science program \ninclude Machine Learning, Data Engineering Platforms, Statistical \nInference, and Applied Data Science.",
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevance": 0.5,
+      "context_precision": 0.5,
+      "context_recall": 0.0,
+      "hyde_alignment": 0.5,
+      "hallucination": 0.0,
+      "composite": 0.5833333333333334
+    }
+  },
+  {
+    "question": "What are the admission requirements for the MS in Applied Data Science program?",
+    "answer": "The admission requirements for the MS in Applied Data Science program at the University of Chicago are as follows:\n\n1. **Educational Background**: Applicants must have a bachelor\u2019s degree, as indicated by the requirement to submit transcripts from all previous colleges and universities attended.\n\n2. **Transcripts**: Applicants need to upload one unofficial transcript from each university attended within their application. Official transcripts are required only if admitted into the program.\n\n3. **English Proficiency**: Applicants whose native language is not English must meet the English language proficiency requirement. This can be demonstrated through TOEFL scores (current requirement is a score of 5, with no subscore requirement) or IELTS scores (a score of 7, also with no subscore requirement).\n\n4. **Letters of Recommendation**: Two letters of recommendation are required. It is strongly recommended that at least one letter be from a direct manager or supervisor who can attest to professional workplace skills such as leadership, teamwork, and initiative.\n\n5. **Work Experience**: The most competitive applicants will have at least 1 year of full-time work experience and one or more relevant, sustained internships. This is particularly emphasized for those applying to the In-Person program.\n\n6. **Resume/CV**: Applicants must submit a resume or CV detailing their work experience, major accomplishments and awards, educational background, and any professional conferences attended.\n\n7. **Statement of Purpose**: Applicants must submit a statement that should not exceed 700 words.\n\n8. **GRE/GMAT Scores**: The GRE or GMAT is not required for admission to the program.\n\nThese requirements apply to both the full-time and part-time options of the program, and for both the In-Person and Online formats. Applicants are encouraged to submit their applications by the early deadline to increase their chances of receiving a scholarship, although scholarships do not require a separate application.",
+    "hypothetical": "To be eligible for the Master of Science in Applied Data Science program, applicants typically must hold a bachelor's degree from an accredited institution with a minimum GPA of 3.0 on a 4.0 scale. Competitive candidates often present degrees in computer science, statistics, mathematics, or related fields. The GRE is required for most applicants, with successful candidates usually scoring above the 70th percentile in the quantitative section. Application materials generally include a statement of purpose that outlines the applicant's academic and professional objectives, two or three letters of recommendation, preferably from academics or professionals in data science or a related field, and an updated CV or resume. Specific work experience is not always mandatory, but experience in data analysis, programming, or related areas can significantly enhance an application. Additionally, some programs may request a brief portfolio of relevant projects or research to demonstrate practical skills in data science.",
+    "chunks_retrieved": 20,
+    "reference_answer": "Applicants need a bachelor\u2019s degree in a related field, with \ncoursework in programming, statistics, and mathematics. The application \nalso requires a personal statement, letters of recommendation, and a \nresume. ",
+    "scores": {
+      "faithfulness": 0.7,
+      "answer_relevance": 1.0,
+      "context_precision": 0.5,
+      "context_recall": 0.5,
+      "hyde_alignment": 0.6,
+      "hallucination": 0.5,
+      "composite": 0.6333333333333333
+    }
+  },
+  {
+    "question": "Can you provide information about the capstone project?",
+    "answer": "The Capstone Project in the context of the Data Science program is a required, comprehensive project that spans two quarters. Here are the key details about the Capstone Project based on the provided context:\n\n1. **Duration and Timing**:\n   - The project is completed over two quarters.\n   - Full-time students typically start their Capstone Project in their third quarter of the program.\n   - Part-time students generally begin their Capstone Project two quarters before their projected graduation quarter.\n\n2. **Content and Focus**:\n   - The Capstone Project encompasses research design, implementation, and writing.\n   - Students have the option to choose between industry-focused projects or research-focused projects.\n   - The project involves working in teams to address real industry or research problems.\n\n3. **Educational Objectives**:\n   - The project aims to practice successful project delivery through effective data discovery, team membership and leadership, project management, and communication at every stage.\n   - It is designed to enhance students' skills in making their analyses more approachable, persuasive, and successful.\n\n4. **Industry Collaboration**:\n   - Some Capstone Projects are completed with real industry partners, providing practical experience and direct application of data science methods.\n   - These partnerships also offer benefits to the sponsors, such as access to a pool of talented students and potential recruitment opportunities.\n\n5. **Program Structure**:\n   - The Capstone Project is part of a broader educational structure that includes other courses and seminars.\n   - The program is tailored to accommodate working professionals by offering courses primarily in the evenings and on weekends.\n   - It is eligible for STEM/OPT, making it suitable for students on educational visas in the U.S.\n\n6. **Additional Opportunities**:\n   - For students in a 2-year program, the Capstone Project can lead into a more extensive thesis project, with an encouragement to focus on research Capstones.\n\nThis project is a core component of the Data Science curriculum, integrating practical, real-world data science applications with academic learning and research.",
+    "hypothetical": "A capstone project is a multifaceted assignment that serves as a culminating academic and intellectual experience for students, typically during their final year of study in programs such as high school, undergraduate, graduate, or post-graduate degrees. The primary objectives of a capstone project are to encourage students to think critically, solve challenging problems, and develop skills such as public speaking, research, media literacy, and teamwork. This project may take the form of a research paper, a scientific experiment, a performance, or a presentation, and often involves choosing a topic of interest and significant to the student. The structure of a capstone project can vary widely depending on the educational level and discipline but typically includes an initial proposal, an extensive research phase, followed by a writing and production process, and culminating in a presentation or exhibition of the work. Specific requirements can also vary but generally include a faculty advisor or mentor's approval and guidance, adherence to disciplinary methodologies, and often a peer review or panel evaluation.",
+    "chunks_retrieved": 15,
+    "reference_answer": "The capstone project is a key component of the MS in Applied \nData Science program, where students work on real-world problems, \napplying their learned skills to develop data-driven solutions. ",
+    "scores": {
+      "faithfulness": 0.5,
+      "answer_relevance": 1.0,
+      "context_precision": 0.8,
+      "context_recall": 0.8,
+      "hyde_alignment": 0.7,
+      "hallucination": 0.4,
+      "composite": 0.7333333333333334
+    }
+  }
+]
