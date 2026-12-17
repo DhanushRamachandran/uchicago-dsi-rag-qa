@@ -1,0 +1,1430 @@
+{
+  "page_title": null,
+  "meta_description": "Explore how UChicago's data science master's degree can develop you into a leader in the field by elevating your technical skillset.",
+  "headings": [
+    {
+      "level": "h3",
+      "text": "About the Data Science Institute"
+    },
+    {
+      "level": "h3",
+      "text": "Jobs & Opportunities"
+    },
+    {
+      "level": "h3",
+      "text": "Visiting DSI @ UChicago"
+    },
+    {
+      "level": "h3",
+      "text": "Contact"
+    },
+    {
+      "level": "h3",
+      "text": "Academic Programs"
+    },
+    {
+      "level": "h3",
+      "text": "Undergraduate Data Science Major"
+    },
+    {
+      "level": "h3",
+      "text": "Master's Programs"
+    },
+    {
+      "level": "h3",
+      "text": "PhD Program"
+    },
+    {
+      "level": "h3",
+      "text": "Other Programs"
+    },
+    {
+      "level": "h3",
+      "text": "Data Science Clinic"
+    },
+    {
+      "level": "h3",
+      "text": "Summer Research Programs"
+    },
+    {
+      "level": "h3",
+      "text": "Preceptors in Data Science"
+    },
+    {
+      "level": "h3",
+      "text": "Initiatives"
+    },
+    {
+      "level": "h3",
+      "text": "AI + Science"
+    },
+    {
+      "level": "h3",
+      "text": "Data & Democracy"
+    },
+    {
+      "level": "h3",
+      "text": "AICE: AI for Climate"
+    },
+    {
+      "level": "h3",
+      "text": "Data Ecology"
+    },
+    {
+      "level": "h3",
+      "text": "Novel Intelligence"
+    },
+    {
+      "level": "h3",
+      "text": "Programs"
+    },
+    {
+      "level": "h3",
+      "text": "Outlier Research & Evaluation"
+    },
+    {
+      "level": "h3",
+      "text": "Open Spatial Lab"
+    },
+    {
+      "level": "h3",
+      "text": "Data Science Software Development Core"
+    },
+    {
+      "level": "h3",
+      "text": "Seed Funding Projects"
+    },
+    {
+      "level": "h3",
+      "text": "Funding Opportunities"
+    },
+    {
+      "level": "h3",
+      "text": "Postdoctoral Programs"
+    },
+    {
+      "level": "h3",
+      "text": "Past Initiatives"
+    },
+    {
+      "level": "h3",
+      "text": "Internet Innovation"
+    },
+    {
+      "level": "h3",
+      "text": "Industry Partnerships"
+    },
+    {
+      "level": "h3",
+      "text": "11th Hour Project Software and Data Hub"
+    },
+    {
+      "level": "h3",
+      "text": "Community Data Fellows"
+    },
+    {
+      "level": "h3",
+      "text": "Data Science for Social Impact Network"
+    },
+    {
+      "level": "h3",
+      "text": "Data4All High School Workshop"
+    },
+    {
+      "level": "h3",
+      "text": "AI+Science Summer School"
+    },
+    {
+      "level": "h3",
+      "text": "Faculty, Leadership, & Staff"
+    },
+    {
+      "level": "h3",
+      "text": "Research Advisory Committee"
+    },
+    {
+      "level": "h3",
+      "text": "Affiliated Faculty"
+    },
+    {
+      "level": "h3",
+      "text": "Postdoctoral Scholars"
+    },
+    {
+      "level": "h3",
+      "text": "News"
+    },
+    {
+      "level": "h2",
+      "text": "University of Chicago Wins Distinguished Laude Institute Moonshots Seed Grant"
+    },
+    {
+      "level": "h2",
+      "text": "University of Chicago Data Science Institute Welcomes Millennium as New Industry Affiliate Partner"
+    },
+    {
+      "level": "h2",
+      "text": "From Chips to Agents: UChicago Watches NVIDIA’s Vision for the Next Era of AI"
+    },
+    {
+      "level": "h3",
+      "text": "Insights"
+    },
+    {
+      "level": "h2",
+      "text": "The Time Constraints of AI Access Could Change How We Think"
+    },
+    {
+      "level": "h2",
+      "text": "Who Gets Hired, Paid, and Liked? Who Gets Credit? New Research Examines AI’s Role in Writing and the Workplace"
+    },
+    {
+      "level": "h2",
+      "text": "What If AI Scientists Could Talk to Each Other?"
+    },
+    {
+      "level": "h3",
+      "text": "Events"
+    },
+    {
+      "level": "h2",
+      "text": "Jorge Jaramillo (UChicago): Schmidt AI in Science Speaker Series"
+    },
+    {
+      "level": "h2",
+      "text": "AICE Speaker Series: Baylor Fox-Kemper (Brown University)"
+    },
+    {
+      "level": "h2",
+      "text": "Data Science Seminar Series: Steve Veldman"
+    },
+    {
+      "level": "h2",
+      "text": "Programs"
+    },
+    {
+      "level": "h2",
+      "text": "In-Person Program"
+    },
+    {
+      "level": "h2",
+      "text": "Online Program"
+    },
+    {
+      "level": "h2",
+      "text": "MBA/MS Program"
+    },
+    {
+      "level": "h2",
+      "text": "Apply Today!"
+    },
+    {
+      "level": "h2",
+      "text": "How to Apply"
+    },
+    {
+      "level": "h2",
+      "text": "Industry Leading Faculty"
+    },
+    {
+      "level": "h2",
+      "text": "Data in Action - Capstone Projects"
+    },
+    {
+      "level": "h2",
+      "text": "How UChicago’s MS in Applied Data Science Prepares Future Innovators"
+    },
+    {
+      "level": "h2",
+      "text": "Start Your Application"
+    },
+    {
+      "level": "h2",
+      "text": "Related News, Insights, and Past Events"
+    },
+    {
+      "level": "h2",
+      "text": "The Time Constraints of AI Access Could Change How We Think"
+    },
+    {
+      "level": "h2",
+      "text": "Who Gets Hired, Paid, and Liked? Who Gets Credit? New Research Examines AI’s Role in Writing and the Workplace"
+    },
+    {
+      "level": "h2",
+      "text": "University of Chicago Announces Partnership with AI Research Commons and Microsoft to Accelerate Midwest AI Startups"
+    },
+    {
+      "level": "h2",
+      "text": "Pathways to Impact in AI and Data Science with the Polsky Center for Entrepreneurship and Innovation"
+    },
+    {
+      "level": "h2",
+      "text": "University of Chicago Wins Distinguished Laude Institute Moonshots Seed Grant"
+    },
+    {
+      "level": "h2",
+      "text": "University of Chicago Data Science Institute Welcomes Millennium as New Industry Affiliate Partner"
+    },
+    {
+      "level": "h2",
+      "text": "For Better Sleep, One MS-ADS Student Turned to Artificial Intelligence"
+    },
+    {
+      "level": "h2",
+      "text": "From Chips to Agents: UChicago Watches NVIDIA’s Vision for the Next Era of AI"
+    },
+    {
+      "level": "h2",
+      "text": "What If AI Scientists Could Talk to Each Other?"
+    },
+    {
+      "level": "h2",
+      "text": "UChicago Researchers Build a Tool to Help Fix Peer Review"
+    },
+    {
+      "level": "h2",
+      "text": "Get Updated"
+    },
+    {
+      "level": "h2",
+      "text": "Follow"
+    }
+  ],
+  "paragraphs": [
+    "The Data Science Institute (DSI) executes the University of Chicago’s bold, innovative vision of Data Science as a new discipline.",
+    "Open faculty, postdoctoral, staff, and student roles with the UChicago Data Science Institute and our partners.",
+    "A curriculum combining computational and analytical skills, domain knowledge, communication skills, and ethics.",
+    "Degree-granting programs in computational analysis and public policy and applied data science.",
+    "Combining training in mathematical foundations of data science, responsible data use, and advanced computational methods.",
+    "An experiential project-based course where students work in teams with real-world clients from industry, academia, and social impact organizations.",
+    "Summer research opportunities for undergraduate students in an immersive, interdisciplinary environment.",
+    "A partnership between the University of Chicago and City Colleges of Chicago to train the next generation of data science educators.",
+    "A new paradigm of transformational AI-enabled scientific discovery across the physical and biological sciences.",
+    "Protecting democracy in the digital age through cross-disciplinary research and convening key stakeholders.",
+    "Inter-discplinary integration of AI with fundamental domain knowledge to accelerate and transform climate research with a focus on both scientific advances and societal impacts.",
+    "The goal of data ecology is to study dataflows and design interventions to control how data impacts our world.",
+    "Exploring how to train AI models that augment rather than mimic human capacity.",
+    "A team committed to bringing equity to education with a focus on learners of all ages from groups historically underrepresented in STEM.",
+    "Creating open source tools and analyses to solve problems using geospatial data science.",
+    "Providing software development and data science services across the University.",
+    "Early-stage, interdisciplinary research funded and supported by the Data Science Institute.",
+    "Open calls for funding for early-stage, transformative data science research.",
+    "Unique opportunities for early-career scientists who wish to advance cutting-edge data science approaches, methods, and applications in research.",
+    "Measuring and analyzing Internet performance and reliability to address inequity in U.S. communities.",
+    "Connecting industry partners to groundbreaking data science research, emerging technologies, and talent acquisition opportunities at UChicago.",
+    "Software and data science for grantees of the 11th Hour Project, which serves nonprofits in energy, food and agriculture, human rights, and marine technology.",
+    "Pairing students with local community organizations to leverage data and technology in service of their mission.",
+    "A consortium of diverse higher education partners to broaden STEM participation and amplify social impact through data science.",
+    "A program introducing Chicago high schoolers to data science and inspiring them to consider career pathways in data science and AI.",
+    "The goal of this yearly program is to introduce a new generation of diverse interdisciplinary graduate students and researchers to the emerging field of AI+Science.",
+    "The University of Chicago’s MS in Applied Data Science program equips you with in-demand expertise and an unparalleled network of global alumni. Take the next step and start your application today.",
+    "Choose from full- and part-time options in our In-Person and Online programs.Apply today!",
+    "The application for entry is open! Prospective Online and In-Person students can apply by June 23, 2026, for full- and part-time study for Autumn 2026 entry. Start your applicationhere.",
+    "You have questions; we have answers. Whether you are just beginning your search or are ready to apply, we are here to help you take the next step.",
+    "UChicago’s Master’s in Applied Data Science program recruits industry leaders from across the country. Meet our instructors and learn how they are shaping the landscape of data science.",
+    "Whether you are early in your career or more advanced, you will benefit from our real-world Capstone Experience. You will have the opportunity to help top companies across multiple sectors to solve real business problems.Sample Capstone Projects.",
+    "Learn how the University of Chicago’s MS in Applied Data Science equips students with strong foundations in machine learning, real-world problem solving, and communication. Current students and alumni share how the curriculum prepares graduates to translate data into meaningful, real-world impact.",
+    "Theapplicationto be considered for Autumn 2026 enrollment is now open! The final application deadline for full- and part-time entrance in Autumn 2026 is June 23, 2026.",
+    "TheIn-Person Programand theOnline Programadmit full- and part-time students for entrance in the autumn quarter."
+  ],
+  "nav_links": [
+    {
+      "text": "About",
+      "href": "https://datascience.uchicago.edu/about/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/about/about-dsi/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/about/about-dsi/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/about/jobs/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/about/visiting-dsi/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/about/contact/"
+    },
+    {
+      "text": "Education",
+      "href": "https://datascience.uchicago.edu/education/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/education/undergrad-major/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/education/undergrad-major/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/education/masters-programs/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/education/masters-programs/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/education/phd-in-data-science/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/education/phd-in-data-science/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/education/data-science-clinic/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/education/data-science-clinic/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/education/summer-research-programs/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/outreach/preceptors/"
+    },
+    {
+      "text": "Research",
+      "href": "https://datascience.uchicago.edu/research/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/research/ai-science/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/research/data-democracy/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/research/aice-ai-for-climate/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/research/data-ecology/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/research/novel-intelligence/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/research/outlier-research-evaluation/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/research/open-spatial-lab/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/research/data-science-software-development-core/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/research/projects/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/research/research-funding/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/research/postdoctoral-programs/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/about/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/research/internet-innovation/"
+    },
+    {
+      "text": "Partnerships",
+      "href": "https://datascience.uchicago.edu/outreach/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/outreach/industry-partnerships/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/outreach/11th-hour-project/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/outreach/community-data-fellows/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/outreach/data-science-for-social-impact-network/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/outreach/data4all/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/events/ai-science-summer-school-2025/"
+    },
+    {
+      "text": "People",
+      "href": "https://datascience.uchicago.edu/about/leadership-staff/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/about/leadership-staff/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/about/research-advisory-committee/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/people/affiliated-faculty/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/fellows-and-scholars/"
+    },
+    {
+      "text": "News & Events",
+      "href": "https://datascience.uchicago.edu/news-events/news/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/news-events/news/"
+    },
+    {
+      "text": "University of Chicago Wins Distinguished Laude Institute Moonshots Seed Grant",
+      "href": "https://datascience.uchicago.edu/news/university-of-chicago-wins-distinguished-laude-institute-moonshots-seed-grant/"
+    },
+    {
+      "text": "University of Chicago Data Science Institute Welcomes Millennium as New Industry Affiliate Partner",
+      "href": "https://datascience.uchicago.edu/news/university-of-chicago-data-science-institute-welcomes-millennium-as-new-industry-affiliate-partner/"
+    },
+    {
+      "text": "From Chips to Agents: UChicago Watches NVIDIA’s Vision for the Next Era of AI",
+      "href": "https://datascience.uchicago.edu/news/from-chips-to-agents-uchicago-watches-nvidias-vision-for-the-next-era-of-ai/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/insights/"
+    },
+    {
+      "text": "The Time Constraints of AI Access Could Change How We Think",
+      "href": "https://datascience.uchicago.edu/insights/the-time-constraints-of-ai-access-could-change-how-we-think/"
+    },
+    {
+      "text": "Who Gets Hired, Paid, and Liked? Who Gets Credit? New Research Examines AI’s Role in Writing and the Workplace",
+      "href": "https://datascience.uchicago.edu/insights/who-gets-hired-paid-and-liked-who-gets-credit-new-research-examines-ais-role-in-writing-and-the-workplace/"
+    },
+    {
+      "text": "What If AI Scientists Could Talk to Each Other?",
+      "href": "https://datascience.uchicago.edu/insights/agent4science/"
+    },
+    {
+      "text": "",
+      "href": "https://datascience.uchicago.edu/news-events/events/"
+    },
+    {
+      "text": "Apr28Jorge Jaramillo (UChicago): Schmidt AI in Science Speaker Series",
+      "href": "https://datascience.uchicago.edu/events/jorge-jaramillo-phd-uchicago-neuroscience-institute-ai-in-science-schmidt-fellows-speaker-series/"
+    },
+    {
+      "text": "Apr29AICE Speaker Series: Baylor Fox-Kemper (Brown University)",
+      "href": "https://datascience.uchicago.edu/events/aice-speaker-series-baylor-fox-kemper-brown-university/"
+    },
+    {
+      "text": "Apr29Data Science Seminar Series: Steve Veldman",
+      "href": "https://datascience.uchicago.edu/events/data-science-seminar-series-steve-veldman/"
+    }
+  ],
+  "all_links": [
+    {
+      "text": "Skip to main content",
+      "href": "#main"
+    },
+    {
+      "text": "About",
+      "href": "https://datascience.uchicago.edu/about/"
+    },
+    {
+      "text": "Education",
+      "href": "https://datascience.uchicago.edu/education/"
+    },
+    {
+      "text": "Research",
+      "href": "https://datascience.uchicago.edu/research/"
+    },
+    {
+      "text": "Partnerships",
+      "href": "https://datascience.uchicago.edu/outreach/"
+    },
+    {
+      "text": "People",
+      "href": "https://datascience.uchicago.edu/about/leadership-staff/"
+    },
+    {
+      "text": "News & Events",
+      "href": "https://datascience.uchicago.edu/news-events/news/"
+    },
+    {
+      "text": "University of Chicago Wins Distinguished Laude Institute Moonshots Seed Grant",
+      "href": "https://datascience.uchicago.edu/news/university-of-chicago-wins-distinguished-laude-institute-moonshots-seed-grant/"
+    },
+    {
+      "text": "University of Chicago Data Science Institute Welcomes Millennium as New Industry Affiliate Partner",
+      "href": "https://datascience.uchicago.edu/news/university-of-chicago-data-science-institute-welcomes-millennium-as-new-industry-affiliate-partner/"
+    },
+    {
+      "text": "From Chips to Agents: UChicago Watches NVIDIA’s Vision for the Next Era of AI",
+      "href": "https://datascience.uchicago.edu/news/from-chips-to-agents-uchicago-watches-nvidias-vision-for-the-next-era-of-ai/"
+    },
+    {
+      "text": "The Time Constraints of AI Access Could Change How We Think",
+      "href": "https://datascience.uchicago.edu/insights/the-time-constraints-of-ai-access-could-change-how-we-think/"
+    },
+    {
+      "text": "Who Gets Hired, Paid, and Liked? Who Gets Credit? New Research Examines AI’s Role in Writing and the Workplace",
+      "href": "https://datascience.uchicago.edu/insights/who-gets-hired-paid-and-liked-who-gets-credit-new-research-examines-ais-role-in-writing-and-the-workplace/"
+    },
+    {
+      "text": "What If AI Scientists Could Talk to Each Other?",
+      "href": "https://datascience.uchicago.edu/insights/agent4science/"
+    },
+    {
+      "text": "Apr28Jorge Jaramillo (UChicago): Schmidt AI in Science Speaker Series",
+      "href": "https://datascience.uchicago.edu/events/jorge-jaramillo-phd-uchicago-neuroscience-institute-ai-in-science-schmidt-fellows-speaker-series/"
+    },
+    {
+      "text": "Apr29AICE Speaker Series: Baylor Fox-Kemper (Brown University)",
+      "href": "https://datascience.uchicago.edu/events/aice-speaker-series-baylor-fox-kemper-brown-university/"
+    },
+    {
+      "text": "Apr29Data Science Seminar Series: Steve Veldman",
+      "href": "https://datascience.uchicago.edu/events/data-science-seminar-series-steve-veldman/"
+    },
+    {
+      "text": "How to Apply",
+      "href": "https://datascience.uchicago.edu/how-to-apply/"
+    },
+    {
+      "text": "Apply today!",
+      "href": "https://apply-psd.uchicago.edu/apply/"
+    },
+    {
+      "text": "In-Person Program",
+      "href": "https://datascience.uchicago.edu/education/masters-programs/ms-in-applied-data-science/in-person-program/"
+    },
+    {
+      "text": "Learn More",
+      "href": "https://datascience.uchicago.edu/education/masters-programs/ms-in-applied-data-science/in-person-program/"
+    },
+    {
+      "text": "Online Program",
+      "href": "https://datascience.uchicago.edu/education/masters-programs/ms-in-applied-data-science/online-program/%20"
+    },
+    {
+      "text": "Learn More",
+      "href": "https://datascience.uchicago.edu/education/masters-programs/ms-in-applied-data-science/online-program/%20"
+    },
+    {
+      "text": "MBA/MS Program",
+      "href": "https://www.chicagobooth.edu/mba/joint-degree/mba-ms-applied-data-science?sc_lang=en"
+    },
+    {
+      "text": "Learn More",
+      "href": "https://www.chicagobooth.edu/mba/joint-degree/mba-ms-applied-data-science?sc_lang=en"
+    },
+    {
+      "text": "here",
+      "href": "https://apply-psd.uchicago.edu/apply/"
+    },
+    {
+      "text": "How to Apply",
+      "href": "https://datascience.uchicago.edu/how-to-apply/"
+    },
+    {
+      "text": "Learn More",
+      "href": "https://datascience.uchicago.edu/about-us/"
+    },
+    {
+      "text": "Sample Capstone Projects",
+      "href": "https://datascience.uchicago.edu/capstone-projects/"
+    },
+    {
+      "text": "Learn More",
+      "href": "https://datascience.uchicago.edu/capstone-projects/"
+    },
+    {
+      "text": "Learn More",
+      "href": "https://datascience.uchicago.edu/education/masters-programs/ms-in-applied-data-science/course-progressions/"
+    },
+    {
+      "text": "application",
+      "href": "https://apply-psd.uchicago.edu/apply/"
+    },
+    {
+      "text": "In-Person Program",
+      "href": "https://datascience.uchicago.edu/education/masters-programs/in-person-program/"
+    },
+    {
+      "text": "Online Program",
+      "href": "https://datascience.uchicago.edu/education/masters-programs/online-program/"
+    },
+    {
+      "text": "FAQs",
+      "href": "https://datascience.uchicago.edu/education/masters-programs/ms-in-applied-data-science/faqs/"
+    },
+    {
+      "text": "PaperApr 22, 2026The Time Constraints of AI Access Could Change How We Think",
+      "href": "https://datascience.uchicago.edu/insights/the-time-constraints-of-ai-access-could-change-how-we-think/"
+    },
+    {
+      "text": "PaperApr 22, 2026Who Gets Hired, Paid, and Liked? Who Gets Credit? New Research Examines AI’s Role in Writing and the Workplace",
+      "href": "https://datascience.uchicago.edu/insights/who-gets-hired-paid-and-liked-who-gets-credit-new-research-examines-ais-role-in-writing-and-the-workplace/"
+    },
+    {
+      "text": "Campus NewsApr 14, 2026University of Chicago Announces Partnership with AI Research Commons and Microsoft to Accelerate Midwest AI Startups",
+      "href": "https://datascience.uchicago.edu/news/university-of-chicago-announces-partnership-with-ai-research-commons-and-microsoft-to-accelerate-midwest-ai-startups/"
+    },
+    {
+      "text": "Apr21Past EventApr 21, 2026Pathways to Impact in AI and Data Science with the Polsky Center for Entrepreneurship and Innovation",
+      "href": "https://datascience.uchicago.edu/events/pathways-to-impact-in-ai-and-data-science-with-the-polsky-center-for-entrepreneurship-and-innovation/"
+    },
+    {
+      "text": "DSI NewsApr 14, 2026University of Chicago Wins Distinguished Laude Institute Moonshots Seed Grant",
+      "href": "https://datascience.uchicago.edu/news/university-of-chicago-wins-distinguished-laude-institute-moonshots-seed-grant/"
+    },
+    {
+      "text": "DSI NewsApr 14, 2026University of Chicago Data Science Institute Welcomes Millennium as New Industry Affiliate Partner",
+      "href": "https://datascience.uchicago.edu/news/university-of-chicago-data-science-institute-welcomes-millennium-as-new-industry-affiliate-partner/"
+    },
+    {
+      "text": "Applied Data ScienceApr 13, 2026For Better Sleep, One MS-ADS Student Turned to Artificial Intelligence",
+      "href": "https://datascience.uchicago.edu/news/for-better-sleep-one-ms-ads-student-turned-to-artificial-intelligence/"
+    },
+    {
+      "text": "DSI NewsApr 08, 2026From Chips to Agents: UChicago Watches NVIDIA’s Vision for the Next Era of AI",
+      "href": "https://datascience.uchicago.edu/news/from-chips-to-agents-uchicago-watches-nvidias-vision-for-the-next-era-of-ai/"
+    },
+    {
+      "text": "Data & SoftwareApr 03, 2026What If AI Scientists Could Talk to Each Other?",
+      "href": "https://datascience.uchicago.edu/insights/agent4science/"
+    },
+    {
+      "text": "Data & SoftwareApr 02, 2026UChicago Researchers Build a Tool to Help Fix Peer Review",
+      "href": "https://datascience.uchicago.edu/insights/openaireview/"
+    },
+    {
+      "text": "DSI",
+      "href": "https://datascience.uchicago.edu"
+    },
+    {
+      "text": "About",
+      "href": "https://datascience.uchicago.edu/about/"
+    },
+    {
+      "text": "People",
+      "href": "https://datascience.uchicago.edu/about/leadership-staff/"
+    },
+    {
+      "text": "Research",
+      "href": "https://datascience.uchicago.edu/research/"
+    },
+    {
+      "text": "Education",
+      "href": "https://datascience.uchicago.edu/education/"
+    },
+    {
+      "text": "Outreach",
+      "href": "https://datascience.uchicago.edu/outreach/"
+    },
+    {
+      "text": "News",
+      "href": "https://datascience.uchicago.edu/news-events/news/"
+    },
+    {
+      "text": "Events",
+      "href": "https://datascience.uchicago.edu/news-events/events/"
+    },
+    {
+      "text": "Jobs",
+      "href": "https://datascience.uchicago.edu/about/jobs/"
+    },
+    {
+      "text": "Newsletter Archive",
+      "href": "https://datascience.uchicago.edu/newsletter-archive/"
+    },
+    {
+      "text": "Physical Sciences Division",
+      "href": "https://physicalsciences.uchicago.edu/"
+    },
+    {
+      "text": "Nondiscrimination Statement",
+      "href": "https://datascience.uchicago.edu/nondiscrimination-statement/"
+    },
+    {
+      "text": "Accessibility",
+      "href": "https://accessibility.uchicago.edu"
+    },
+    {
+      "text": "Contact",
+      "href": "https://datascience.uchicago.edu/about/contact/"
+    },
+    {
+      "text": "How to Apply",
+      "href": "https://datascience.uchicago.edu/education/masters-programs/ms-in-applied-data-science/how-to-apply/"
+    },
+    {
+      "text": "FAQs",
+      "href": "https://datascience.uchicago.edu/education/masters-programs/ms-in-applied-data-science/faqs/"
+    },
+    {
+      "text": "Career Outcomes",
+      "href": "https://datascience.uchicago.edu/education/masters-programs/ms-in-applied-data-science/career-outcomes/"
+    }
+  ],
+  "lists": [
+    {
+      "type": "ul",
+      "items": [
+        "AboutAbout the Data Science InstituteThe Data Science Institute (DSI) executes the University of Chicago’s bold, innovative vision of Data Science as a new discipline.Jobs & OpportunitiesOpen faculty, postdoctoral, staff, and student roles with the UChicago Data Science Institute and our partners.Visiting DSI @ UChicagoContact",
+        "About the Data Science InstituteThe Data Science Institute (DSI) executes the University of Chicago’s bold, innovative vision of Data Science as a new discipline.Jobs & OpportunitiesOpen faculty, postdoctoral, staff, and student roles with the UChicago Data Science Institute and our partners.Visiting DSI @ UChicagoContact",
+        "About the Data Science InstituteThe Data Science Institute (DSI) executes the University of Chicago’s bold, innovative vision of Data Science as a new discipline.",
+        "About the Data Science InstituteThe Data Science Institute (DSI) executes the University of Chicago’s bold, innovative vision of Data Science as a new discipline.",
+        "Jobs & OpportunitiesOpen faculty, postdoctoral, staff, and student roles with the UChicago Data Science Institute and our partners.Visiting DSI @ UChicagoContact",
+        "Jobs & OpportunitiesOpen faculty, postdoctoral, staff, and student roles with the UChicago Data Science Institute and our partners.",
+        "Visiting DSI @ UChicago",
+        "Contact",
+        "EducationAcademic ProgramsUndergraduate Data Science MajorA curriculum combining computational and analytical skills, domain knowledge, communication skills, and ethics.Master's ProgramsDegree-granting programs in computational analysis and public policy and applied data science.PhD ProgramCombining training in mathematical foundations of data science, responsible data use, and advanced computational methods.Other ProgramsData Science ClinicAn experiential project-based course where students work in teams with real-world clients from industry, academia, and social impact organizations.Summer Research ProgramsSummer research opportunities for undergraduate students in an immersive, interdisciplinary environment.Preceptors in Data ScienceA partnership between the University of Chicago and City Colleges of Chicago to train the next generation of data science educators.",
+        "Academic ProgramsUndergraduate Data Science MajorA curriculum combining computational and analytical skills, domain knowledge, communication skills, and ethics.Master's ProgramsDegree-granting programs in computational analysis and public policy and applied data science.PhD ProgramCombining training in mathematical foundations of data science, responsible data use, and advanced computational methods.Other ProgramsData Science ClinicAn experiential project-based course where students work in teams with real-world clients from industry, academia, and social impact organizations.Summer Research ProgramsSummer research opportunities for undergraduate students in an immersive, interdisciplinary environment.Preceptors in Data ScienceA partnership between the University of Chicago and City Colleges of Chicago to train the next generation of data science educators.",
+        "Academic ProgramsUndergraduate Data Science MajorA curriculum combining computational and analytical skills, domain knowledge, communication skills, and ethics.Master's ProgramsDegree-granting programs in computational analysis and public policy and applied data science.PhD ProgramCombining training in mathematical foundations of data science, responsible data use, and advanced computational methods.",
+        "Academic Programs",
+        "Undergraduate Data Science MajorA curriculum combining computational and analytical skills, domain knowledge, communication skills, and ethics.",
+        "Master's ProgramsDegree-granting programs in computational analysis and public policy and applied data science.",
+        "PhD ProgramCombining training in mathematical foundations of data science, responsible data use, and advanced computational methods.",
+        "Other ProgramsData Science ClinicAn experiential project-based course where students work in teams with real-world clients from industry, academia, and social impact organizations.Summer Research ProgramsSummer research opportunities for undergraduate students in an immersive, interdisciplinary environment.Preceptors in Data ScienceA partnership between the University of Chicago and City Colleges of Chicago to train the next generation of data science educators.",
+        "Other Programs",
+        "Data Science ClinicAn experiential project-based course where students work in teams with real-world clients from industry, academia, and social impact organizations.",
+        "Summer Research ProgramsSummer research opportunities for undergraduate students in an immersive, interdisciplinary environment.",
+        "Preceptors in Data ScienceA partnership between the University of Chicago and City Colleges of Chicago to train the next generation of data science educators.",
+        "ResearchInitiativesAI + ScienceA new paradigm of transformational AI-enabled scientific discovery across the physical and biological sciences.Data & DemocracyProtecting democracy in the digital age through cross-disciplinary research and convening key stakeholders.AICE: AI for ClimateInter-discplinary integration of AI with fundamental domain knowledge to accelerate and transform climate research with a focus on both scientific advances and societal impacts.Data EcologyThe goal of data ecology is to study dataflows and design interventions to control how data impacts our world.Novel IntelligenceExploring how to train AI models that augment rather than mimic human capacity.ProgramsOutlier Research & EvaluationA team committed to bringing equity to education with a focus on learners of all ages from groups historically underrepresented in STEM.Open Spatial LabCreating open source tools and analyses to solve problems using geospatial data science.Data Science Software Development CoreProviding software development and data science services across the University.Seed Funding ProjectsEarly-stage, interdisciplinary research funded and supported by the Data Science Institute.Funding OpportunitiesOpen calls for funding for early-stage, transformative data science research.Postdoctoral ProgramsUnique opportunities for early-career scientists who wish to advance cutting-edge data science approaches, methods, and applications in research.Past InitiativesInternet InnovationMeasuring and analyzing Internet performance and reliability to address inequity in U.S. communities.",
+        "InitiativesAI + ScienceA new paradigm of transformational AI-enabled scientific discovery across the physical and biological sciences.Data & DemocracyProtecting democracy in the digital age through cross-disciplinary research and convening key stakeholders.AICE: AI for ClimateInter-discplinary integration of AI with fundamental domain knowledge to accelerate and transform climate research with a focus on both scientific advances and societal impacts.Data EcologyThe goal of data ecology is to study dataflows and design interventions to control how data impacts our world.Novel IntelligenceExploring how to train AI models that augment rather than mimic human capacity.ProgramsOutlier Research & EvaluationA team committed to bringing equity to education with a focus on learners of all ages from groups historically underrepresented in STEM.Open Spatial LabCreating open source tools and analyses to solve problems using geospatial data science.Data Science Software Development CoreProviding software development and data science services across the University.Seed Funding ProjectsEarly-stage, interdisciplinary research funded and supported by the Data Science Institute.Funding OpportunitiesOpen calls for funding for early-stage, transformative data science research.Postdoctoral ProgramsUnique opportunities for early-career scientists who wish to advance cutting-edge data science approaches, methods, and applications in research.Past InitiativesInternet InnovationMeasuring and analyzing Internet performance and reliability to address inequity in U.S. communities.",
+        "InitiativesAI + ScienceA new paradigm of transformational AI-enabled scientific discovery across the physical and biological sciences.Data & DemocracyProtecting democracy in the digital age through cross-disciplinary research and convening key stakeholders.AICE: AI for ClimateInter-discplinary integration of AI with fundamental domain knowledge to accelerate and transform climate research with a focus on both scientific advances and societal impacts.Data EcologyThe goal of data ecology is to study dataflows and design interventions to control how data impacts our world.Novel IntelligenceExploring how to train AI models that augment rather than mimic human capacity.",
+        "Initiatives",
+        "AI + ScienceA new paradigm of transformational AI-enabled scientific discovery across the physical and biological sciences.",
+        "Data & DemocracyProtecting democracy in the digital age through cross-disciplinary research and convening key stakeholders.",
+        "AICE: AI for ClimateInter-discplinary integration of AI with fundamental domain knowledge to accelerate and transform climate research with a focus on both scientific advances and societal impacts.",
+        "Data EcologyThe goal of data ecology is to study dataflows and design interventions to control how data impacts our world.",
+        "Novel IntelligenceExploring how to train AI models that augment rather than mimic human capacity.",
+        "ProgramsOutlier Research & EvaluationA team committed to bringing equity to education with a focus on learners of all ages from groups historically underrepresented in STEM.Open Spatial LabCreating open source tools and analyses to solve problems using geospatial data science.Data Science Software Development CoreProviding software development and data science services across the University.Seed Funding ProjectsEarly-stage, interdisciplinary research funded and supported by the Data Science Institute.Funding OpportunitiesOpen calls for funding for early-stage, transformative data science research.Postdoctoral ProgramsUnique opportunities for early-career scientists who wish to advance cutting-edge data science approaches, methods, and applications in research.",
+        "Programs",
+        "Outlier Research & EvaluationA team committed to bringing equity to education with a focus on learners of all ages from groups historically underrepresented in STEM.",
+        "Open Spatial LabCreating open source tools and analyses to solve problems using geospatial data science.",
+        "Data Science Software Development CoreProviding software development and data science services across the University.",
+        "Seed Funding ProjectsEarly-stage, interdisciplinary research funded and supported by the Data Science Institute.",
+        "Funding OpportunitiesOpen calls for funding for early-stage, transformative data science research.",
+        "Postdoctoral ProgramsUnique opportunities for early-career scientists who wish to advance cutting-edge data science approaches, methods, and applications in research.",
+        "Past InitiativesInternet InnovationMeasuring and analyzing Internet performance and reliability to address inequity in U.S. communities.",
+        "Past Initiatives",
+        "Internet InnovationMeasuring and analyzing Internet performance and reliability to address inequity in U.S. communities.",
+        "PartnershipsIndustry PartnershipsConnecting industry partners to groundbreaking data science research, emerging technologies, and talent acquisition opportunities at UChicago.11th Hour Project Software and Data HubSoftware and data science for grantees of the 11th Hour Project, which serves nonprofits in energy, food and agriculture, human rights, and marine technology.Community Data FellowsPairing students with local community organizations to leverage data and technology in service of their mission.Data Science for Social Impact NetworkA consortium of diverse higher education partners to broaden STEM participation and amplify social impact through data science.Data4All High School WorkshopA program introducing Chicago high schoolers to data science and inspiring them to consider career pathways in data science and AI.AI+Science Summer SchoolThe goal of this yearly program is to introduce a new generation of diverse interdisciplinary graduate students and researchers to the emerging field of AI+Science.",
+        "Industry PartnershipsConnecting industry partners to groundbreaking data science research, emerging technologies, and talent acquisition opportunities at UChicago.11th Hour Project Software and Data HubSoftware and data science for grantees of the 11th Hour Project, which serves nonprofits in energy, food and agriculture, human rights, and marine technology.Community Data FellowsPairing students with local community organizations to leverage data and technology in service of their mission.Data Science for Social Impact NetworkA consortium of diverse higher education partners to broaden STEM participation and amplify social impact through data science.Data4All High School WorkshopA program introducing Chicago high schoolers to data science and inspiring them to consider career pathways in data science and AI.AI+Science Summer SchoolThe goal of this yearly program is to introduce a new generation of diverse interdisciplinary graduate students and researchers to the emerging field of AI+Science.",
+        "Industry PartnershipsConnecting industry partners to groundbreaking data science research, emerging technologies, and talent acquisition opportunities at UChicago.11th Hour Project Software and Data HubSoftware and data science for grantees of the 11th Hour Project, which serves nonprofits in energy, food and agriculture, human rights, and marine technology.Community Data FellowsPairing students with local community organizations to leverage data and technology in service of their mission.",
+        "Industry PartnershipsConnecting industry partners to groundbreaking data science research, emerging technologies, and talent acquisition opportunities at UChicago.",
+        "11th Hour Project Software and Data HubSoftware and data science for grantees of the 11th Hour Project, which serves nonprofits in energy, food and agriculture, human rights, and marine technology.",
+        "Community Data FellowsPairing students with local community organizations to leverage data and technology in service of their mission.",
+        "Data Science for Social Impact NetworkA consortium of diverse higher education partners to broaden STEM participation and amplify social impact through data science.Data4All High School WorkshopA program introducing Chicago high schoolers to data science and inspiring them to consider career pathways in data science and AI.AI+Science Summer SchoolThe goal of this yearly program is to introduce a new generation of diverse interdisciplinary graduate students and researchers to the emerging field of AI+Science.",
+        "Data Science for Social Impact NetworkA consortium of diverse higher education partners to broaden STEM participation and amplify social impact through data science.",
+        "Data4All High School WorkshopA program introducing Chicago high schoolers to data science and inspiring them to consider career pathways in data science and AI.",
+        "AI+Science Summer SchoolThe goal of this yearly program is to introduce a new generation of diverse interdisciplinary graduate students and researchers to the emerging field of AI+Science.",
+        "PeopleFaculty, Leadership, & StaffResearch Advisory CommitteeAffiliated FacultyPostdoctoral Scholars",
+        "Faculty, Leadership, & StaffResearch Advisory CommitteeAffiliated FacultyPostdoctoral Scholars",
+        "Faculty, Leadership, & StaffResearch Advisory CommitteeAffiliated FacultyPostdoctoral Scholars",
+        "Faculty, Leadership, & Staff",
+        "Research Advisory Committee",
+        "Affiliated Faculty",
+        "Postdoctoral Scholars",
+        "News & EventsNewsUniversity of Chicago Wins Distinguished Laude Institute Moonshots Seed GrantUniversity of Chicago Data Science Institute Welcomes Millennium as New Industry Affiliate PartnerFrom Chips to Agents: UChicago Watches NVIDIA’s Vision for the Next Era of AIInsightsThe Time Constraints of AI Access Could Change How We ThinkWho Gets Hired, Paid, and Liked? Who Gets Credit? New Research Examines AI’s Role in Writing and the WorkplaceWhat If AI Scientists Could Talk to Each Other?EventsApr28Jorge Jaramillo (UChicago): Schmidt AI in Science Speaker SeriesApr29AICE Speaker Series: Baylor Fox-Kemper (Brown University)Apr29Data Science Seminar Series: Steve Veldman",
+        "NewsUniversity of Chicago Wins Distinguished Laude Institute Moonshots Seed GrantUniversity of Chicago Data Science Institute Welcomes Millennium as New Industry Affiliate PartnerFrom Chips to Agents: UChicago Watches NVIDIA’s Vision for the Next Era of AIInsightsThe Time Constraints of AI Access Could Change How We ThinkWho Gets Hired, Paid, and Liked? Who Gets Credit? New Research Examines AI’s Role in Writing and the WorkplaceWhat If AI Scientists Could Talk to Each Other?EventsApr28Jorge Jaramillo (UChicago): Schmidt AI in Science Speaker SeriesApr29AICE Speaker Series: Baylor Fox-Kemper (Brown University)Apr29Data Science Seminar Series: Steve Veldman",
+        "NewsUniversity of Chicago Wins Distinguished Laude Institute Moonshots Seed GrantUniversity of Chicago Data Science Institute Welcomes Millennium as New Industry Affiliate PartnerFrom Chips to Agents: UChicago Watches NVIDIA’s Vision for the Next Era of AI",
+        "News",
+        "University of Chicago Wins Distinguished Laude Institute Moonshots Seed GrantUniversity of Chicago Data Science Institute Welcomes Millennium as New Industry Affiliate PartnerFrom Chips to Agents: UChicago Watches NVIDIA’s Vision for the Next Era of AI",
+        "InsightsThe Time Constraints of AI Access Could Change How We ThinkWho Gets Hired, Paid, and Liked? Who Gets Credit? New Research Examines AI’s Role in Writing and the WorkplaceWhat If AI Scientists Could Talk to Each Other?",
+        "Insights",
+        "The Time Constraints of AI Access Could Change How We ThinkWho Gets Hired, Paid, and Liked? Who Gets Credit? New Research Examines AI’s Role in Writing and the WorkplaceWhat If AI Scientists Could Talk to Each Other?",
+        "EventsApr28Jorge Jaramillo (UChicago): Schmidt AI in Science Speaker SeriesApr29AICE Speaker Series: Baylor Fox-Kemper (Brown University)Apr29Data Science Seminar Series: Steve Veldman",
+        "Events",
+        "Apr28Jorge Jaramillo (UChicago): Schmidt AI in Science Speaker SeriesApr29AICE Speaker Series: Baylor Fox-Kemper (Brown University)Apr29Data Science Seminar Series: Steve Veldman",
+        "Search SiteSearchTo search this site, enter a search termarrow-right-largeSubmit",
+        "SearchTo search this site, enter a search termarrow-right-largeSubmit",
+        "SearchTo search this site, enter a search termarrow-right-largeSubmit",
+        "SearchTo search this site, enter a search termarrow-right-largeSubmit"
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "About the Data Science InstituteThe Data Science Institute (DSI) executes the University of Chicago’s bold, innovative vision of Data Science as a new discipline.Jobs & OpportunitiesOpen faculty, postdoctoral, staff, and student roles with the UChicago Data Science Institute and our partners.Visiting DSI @ UChicagoContact",
+        "About the Data Science InstituteThe Data Science Institute (DSI) executes the University of Chicago’s bold, innovative vision of Data Science as a new discipline.",
+        "About the Data Science InstituteThe Data Science Institute (DSI) executes the University of Chicago’s bold, innovative vision of Data Science as a new discipline.",
+        "Jobs & OpportunitiesOpen faculty, postdoctoral, staff, and student roles with the UChicago Data Science Institute and our partners.Visiting DSI @ UChicagoContact",
+        "Jobs & OpportunitiesOpen faculty, postdoctoral, staff, and student roles with the UChicago Data Science Institute and our partners.",
+        "Visiting DSI @ UChicago",
+        "Contact"
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "About the Data Science InstituteThe Data Science Institute (DSI) executes the University of Chicago’s bold, innovative vision of Data Science as a new discipline.",
+        "About the Data Science InstituteThe Data Science Institute (DSI) executes the University of Chicago’s bold, innovative vision of Data Science as a new discipline.",
+        "Jobs & OpportunitiesOpen faculty, postdoctoral, staff, and student roles with the UChicago Data Science Institute and our partners.Visiting DSI @ UChicagoContact",
+        "Jobs & OpportunitiesOpen faculty, postdoctoral, staff, and student roles with the UChicago Data Science Institute and our partners.",
+        "Visiting DSI @ UChicago",
+        "Contact"
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "About the Data Science InstituteThe Data Science Institute (DSI) executes the University of Chicago’s bold, innovative vision of Data Science as a new discipline."
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Jobs & OpportunitiesOpen faculty, postdoctoral, staff, and student roles with the UChicago Data Science Institute and our partners.",
+        "Visiting DSI @ UChicago",
+        "Contact"
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Academic ProgramsUndergraduate Data Science MajorA curriculum combining computational and analytical skills, domain knowledge, communication skills, and ethics.Master's ProgramsDegree-granting programs in computational analysis and public policy and applied data science.PhD ProgramCombining training in mathematical foundations of data science, responsible data use, and advanced computational methods.Other ProgramsData Science ClinicAn experiential project-based course where students work in teams with real-world clients from industry, academia, and social impact organizations.Summer Research ProgramsSummer research opportunities for undergraduate students in an immersive, interdisciplinary environment.Preceptors in Data ScienceA partnership between the University of Chicago and City Colleges of Chicago to train the next generation of data science educators.",
+        "Academic ProgramsUndergraduate Data Science MajorA curriculum combining computational and analytical skills, domain knowledge, communication skills, and ethics.Master's ProgramsDegree-granting programs in computational analysis and public policy and applied data science.PhD ProgramCombining training in mathematical foundations of data science, responsible data use, and advanced computational methods.",
+        "Academic Programs",
+        "Undergraduate Data Science MajorA curriculum combining computational and analytical skills, domain knowledge, communication skills, and ethics.",
+        "Master's ProgramsDegree-granting programs in computational analysis and public policy and applied data science.",
+        "PhD ProgramCombining training in mathematical foundations of data science, responsible data use, and advanced computational methods.",
+        "Other ProgramsData Science ClinicAn experiential project-based course where students work in teams with real-world clients from industry, academia, and social impact organizations.Summer Research ProgramsSummer research opportunities for undergraduate students in an immersive, interdisciplinary environment.Preceptors in Data ScienceA partnership between the University of Chicago and City Colleges of Chicago to train the next generation of data science educators.",
+        "Other Programs",
+        "Data Science ClinicAn experiential project-based course where students work in teams with real-world clients from industry, academia, and social impact organizations.",
+        "Summer Research ProgramsSummer research opportunities for undergraduate students in an immersive, interdisciplinary environment.",
+        "Preceptors in Data ScienceA partnership between the University of Chicago and City Colleges of Chicago to train the next generation of data science educators."
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Academic ProgramsUndergraduate Data Science MajorA curriculum combining computational and analytical skills, domain knowledge, communication skills, and ethics.Master's ProgramsDegree-granting programs in computational analysis and public policy and applied data science.PhD ProgramCombining training in mathematical foundations of data science, responsible data use, and advanced computational methods.",
+        "Academic Programs",
+        "Undergraduate Data Science MajorA curriculum combining computational and analytical skills, domain knowledge, communication skills, and ethics.",
+        "Master's ProgramsDegree-granting programs in computational analysis and public policy and applied data science.",
+        "PhD ProgramCombining training in mathematical foundations of data science, responsible data use, and advanced computational methods.",
+        "Other ProgramsData Science ClinicAn experiential project-based course where students work in teams with real-world clients from industry, academia, and social impact organizations.Summer Research ProgramsSummer research opportunities for undergraduate students in an immersive, interdisciplinary environment.Preceptors in Data ScienceA partnership between the University of Chicago and City Colleges of Chicago to train the next generation of data science educators.",
+        "Other Programs",
+        "Data Science ClinicAn experiential project-based course where students work in teams with real-world clients from industry, academia, and social impact organizations.",
+        "Summer Research ProgramsSummer research opportunities for undergraduate students in an immersive, interdisciplinary environment.",
+        "Preceptors in Data ScienceA partnership between the University of Chicago and City Colleges of Chicago to train the next generation of data science educators."
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Academic Programs",
+        "Undergraduate Data Science MajorA curriculum combining computational and analytical skills, domain knowledge, communication skills, and ethics.",
+        "Master's ProgramsDegree-granting programs in computational analysis and public policy and applied data science.",
+        "PhD ProgramCombining training in mathematical foundations of data science, responsible data use, and advanced computational methods."
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Other Programs",
+        "Data Science ClinicAn experiential project-based course where students work in teams with real-world clients from industry, academia, and social impact organizations.",
+        "Summer Research ProgramsSummer research opportunities for undergraduate students in an immersive, interdisciplinary environment.",
+        "Preceptors in Data ScienceA partnership between the University of Chicago and City Colleges of Chicago to train the next generation of data science educators."
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "InitiativesAI + ScienceA new paradigm of transformational AI-enabled scientific discovery across the physical and biological sciences.Data & DemocracyProtecting democracy in the digital age through cross-disciplinary research and convening key stakeholders.AICE: AI for ClimateInter-discplinary integration of AI with fundamental domain knowledge to accelerate and transform climate research with a focus on both scientific advances and societal impacts.Data EcologyThe goal of data ecology is to study dataflows and design interventions to control how data impacts our world.Novel IntelligenceExploring how to train AI models that augment rather than mimic human capacity.ProgramsOutlier Research & EvaluationA team committed to bringing equity to education with a focus on learners of all ages from groups historically underrepresented in STEM.Open Spatial LabCreating open source tools and analyses to solve problems using geospatial data science.Data Science Software Development CoreProviding software development and data science services across the University.Seed Funding ProjectsEarly-stage, interdisciplinary research funded and supported by the Data Science Institute.Funding OpportunitiesOpen calls for funding for early-stage, transformative data science research.Postdoctoral ProgramsUnique opportunities for early-career scientists who wish to advance cutting-edge data science approaches, methods, and applications in research.Past InitiativesInternet InnovationMeasuring and analyzing Internet performance and reliability to address inequity in U.S. communities.",
+        "InitiativesAI + ScienceA new paradigm of transformational AI-enabled scientific discovery across the physical and biological sciences.Data & DemocracyProtecting democracy in the digital age through cross-disciplinary research and convening key stakeholders.AICE: AI for ClimateInter-discplinary integration of AI with fundamental domain knowledge to accelerate and transform climate research with a focus on both scientific advances and societal impacts.Data EcologyThe goal of data ecology is to study dataflows and design interventions to control how data impacts our world.Novel IntelligenceExploring how to train AI models that augment rather than mimic human capacity.",
+        "Initiatives",
+        "AI + ScienceA new paradigm of transformational AI-enabled scientific discovery across the physical and biological sciences.",
+        "Data & DemocracyProtecting democracy in the digital age through cross-disciplinary research and convening key stakeholders.",
+        "AICE: AI for ClimateInter-discplinary integration of AI with fundamental domain knowledge to accelerate and transform climate research with a focus on both scientific advances and societal impacts.",
+        "Data EcologyThe goal of data ecology is to study dataflows and design interventions to control how data impacts our world.",
+        "Novel IntelligenceExploring how to train AI models that augment rather than mimic human capacity.",
+        "ProgramsOutlier Research & EvaluationA team committed to bringing equity to education with a focus on learners of all ages from groups historically underrepresented in STEM.Open Spatial LabCreating open source tools and analyses to solve problems using geospatial data science.Data Science Software Development CoreProviding software development and data science services across the University.Seed Funding ProjectsEarly-stage, interdisciplinary research funded and supported by the Data Science Institute.Funding OpportunitiesOpen calls for funding for early-stage, transformative data science research.Postdoctoral ProgramsUnique opportunities for early-career scientists who wish to advance cutting-edge data science approaches, methods, and applications in research.",
+        "Programs",
+        "Outlier Research & EvaluationA team committed to bringing equity to education with a focus on learners of all ages from groups historically underrepresented in STEM.",
+        "Open Spatial LabCreating open source tools and analyses to solve problems using geospatial data science.",
+        "Data Science Software Development CoreProviding software development and data science services across the University.",
+        "Seed Funding ProjectsEarly-stage, interdisciplinary research funded and supported by the Data Science Institute.",
+        "Funding OpportunitiesOpen calls for funding for early-stage, transformative data science research.",
+        "Postdoctoral ProgramsUnique opportunities for early-career scientists who wish to advance cutting-edge data science approaches, methods, and applications in research.",
+        "Past InitiativesInternet InnovationMeasuring and analyzing Internet performance and reliability to address inequity in U.S. communities.",
+        "Past Initiatives",
+        "Internet InnovationMeasuring and analyzing Internet performance and reliability to address inequity in U.S. communities."
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "InitiativesAI + ScienceA new paradigm of transformational AI-enabled scientific discovery across the physical and biological sciences.Data & DemocracyProtecting democracy in the digital age through cross-disciplinary research and convening key stakeholders.AICE: AI for ClimateInter-discplinary integration of AI with fundamental domain knowledge to accelerate and transform climate research with a focus on both scientific advances and societal impacts.Data EcologyThe goal of data ecology is to study dataflows and design interventions to control how data impacts our world.Novel IntelligenceExploring how to train AI models that augment rather than mimic human capacity.",
+        "Initiatives",
+        "AI + ScienceA new paradigm of transformational AI-enabled scientific discovery across the physical and biological sciences.",
+        "Data & DemocracyProtecting democracy in the digital age through cross-disciplinary research and convening key stakeholders.",
+        "AICE: AI for ClimateInter-discplinary integration of AI with fundamental domain knowledge to accelerate and transform climate research with a focus on both scientific advances and societal impacts.",
+        "Data EcologyThe goal of data ecology is to study dataflows and design interventions to control how data impacts our world.",
+        "Novel IntelligenceExploring how to train AI models that augment rather than mimic human capacity.",
+        "ProgramsOutlier Research & EvaluationA team committed to bringing equity to education with a focus on learners of all ages from groups historically underrepresented in STEM.Open Spatial LabCreating open source tools and analyses to solve problems using geospatial data science.Data Science Software Development CoreProviding software development and data science services across the University.Seed Funding ProjectsEarly-stage, interdisciplinary research funded and supported by the Data Science Institute.Funding OpportunitiesOpen calls for funding for early-stage, transformative data science research.Postdoctoral ProgramsUnique opportunities for early-career scientists who wish to advance cutting-edge data science approaches, methods, and applications in research.",
+        "Programs",
+        "Outlier Research & EvaluationA team committed to bringing equity to education with a focus on learners of all ages from groups historically underrepresented in STEM.",
+        "Open Spatial LabCreating open source tools and analyses to solve problems using geospatial data science.",
+        "Data Science Software Development CoreProviding software development and data science services across the University.",
+        "Seed Funding ProjectsEarly-stage, interdisciplinary research funded and supported by the Data Science Institute.",
+        "Funding OpportunitiesOpen calls for funding for early-stage, transformative data science research.",
+        "Postdoctoral ProgramsUnique opportunities for early-career scientists who wish to advance cutting-edge data science approaches, methods, and applications in research.",
+        "Past InitiativesInternet InnovationMeasuring and analyzing Internet performance and reliability to address inequity in U.S. communities.",
+        "Past Initiatives",
+        "Internet InnovationMeasuring and analyzing Internet performance and reliability to address inequity in U.S. communities."
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Initiatives",
+        "AI + ScienceA new paradigm of transformational AI-enabled scientific discovery across the physical and biological sciences.",
+        "Data & DemocracyProtecting democracy in the digital age through cross-disciplinary research and convening key stakeholders.",
+        "AICE: AI for ClimateInter-discplinary integration of AI with fundamental domain knowledge to accelerate and transform climate research with a focus on both scientific advances and societal impacts.",
+        "Data EcologyThe goal of data ecology is to study dataflows and design interventions to control how data impacts our world.",
+        "Novel IntelligenceExploring how to train AI models that augment rather than mimic human capacity."
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Programs",
+        "Outlier Research & EvaluationA team committed to bringing equity to education with a focus on learners of all ages from groups historically underrepresented in STEM.",
+        "Open Spatial LabCreating open source tools and analyses to solve problems using geospatial data science.",
+        "Data Science Software Development CoreProviding software development and data science services across the University.",
+        "Seed Funding ProjectsEarly-stage, interdisciplinary research funded and supported by the Data Science Institute.",
+        "Funding OpportunitiesOpen calls for funding for early-stage, transformative data science research.",
+        "Postdoctoral ProgramsUnique opportunities for early-career scientists who wish to advance cutting-edge data science approaches, methods, and applications in research."
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Past Initiatives",
+        "Internet InnovationMeasuring and analyzing Internet performance and reliability to address inequity in U.S. communities."
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Industry PartnershipsConnecting industry partners to groundbreaking data science research, emerging technologies, and talent acquisition opportunities at UChicago.11th Hour Project Software and Data HubSoftware and data science for grantees of the 11th Hour Project, which serves nonprofits in energy, food and agriculture, human rights, and marine technology.Community Data FellowsPairing students with local community organizations to leverage data and technology in service of their mission.Data Science for Social Impact NetworkA consortium of diverse higher education partners to broaden STEM participation and amplify social impact through data science.Data4All High School WorkshopA program introducing Chicago high schoolers to data science and inspiring them to consider career pathways in data science and AI.AI+Science Summer SchoolThe goal of this yearly program is to introduce a new generation of diverse interdisciplinary graduate students and researchers to the emerging field of AI+Science.",
+        "Industry PartnershipsConnecting industry partners to groundbreaking data science research, emerging technologies, and talent acquisition opportunities at UChicago.11th Hour Project Software and Data HubSoftware and data science for grantees of the 11th Hour Project, which serves nonprofits in energy, food and agriculture, human rights, and marine technology.Community Data FellowsPairing students with local community organizations to leverage data and technology in service of their mission.",
+        "Industry PartnershipsConnecting industry partners to groundbreaking data science research, emerging technologies, and talent acquisition opportunities at UChicago.",
+        "11th Hour Project Software and Data HubSoftware and data science for grantees of the 11th Hour Project, which serves nonprofits in energy, food and agriculture, human rights, and marine technology.",
+        "Community Data FellowsPairing students with local community organizations to leverage data and technology in service of their mission.",
+        "Data Science for Social Impact NetworkA consortium of diverse higher education partners to broaden STEM participation and amplify social impact through data science.Data4All High School WorkshopA program introducing Chicago high schoolers to data science and inspiring them to consider career pathways in data science and AI.AI+Science Summer SchoolThe goal of this yearly program is to introduce a new generation of diverse interdisciplinary graduate students and researchers to the emerging field of AI+Science.",
+        "Data Science for Social Impact NetworkA consortium of diverse higher education partners to broaden STEM participation and amplify social impact through data science.",
+        "Data4All High School WorkshopA program introducing Chicago high schoolers to data science and inspiring them to consider career pathways in data science and AI.",
+        "AI+Science Summer SchoolThe goal of this yearly program is to introduce a new generation of diverse interdisciplinary graduate students and researchers to the emerging field of AI+Science."
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Industry PartnershipsConnecting industry partners to groundbreaking data science research, emerging technologies, and talent acquisition opportunities at UChicago.11th Hour Project Software and Data HubSoftware and data science for grantees of the 11th Hour Project, which serves nonprofits in energy, food and agriculture, human rights, and marine technology.Community Data FellowsPairing students with local community organizations to leverage data and technology in service of their mission.",
+        "Industry PartnershipsConnecting industry partners to groundbreaking data science research, emerging technologies, and talent acquisition opportunities at UChicago.",
+        "11th Hour Project Software and Data HubSoftware and data science for grantees of the 11th Hour Project, which serves nonprofits in energy, food and agriculture, human rights, and marine technology.",
+        "Community Data FellowsPairing students with local community organizations to leverage data and technology in service of their mission.",
+        "Data Science for Social Impact NetworkA consortium of diverse higher education partners to broaden STEM participation and amplify social impact through data science.Data4All High School WorkshopA program introducing Chicago high schoolers to data science and inspiring them to consider career pathways in data science and AI.AI+Science Summer SchoolThe goal of this yearly program is to introduce a new generation of diverse interdisciplinary graduate students and researchers to the emerging field of AI+Science.",
+        "Data Science for Social Impact NetworkA consortium of diverse higher education partners to broaden STEM participation and amplify social impact through data science.",
+        "Data4All High School WorkshopA program introducing Chicago high schoolers to data science and inspiring them to consider career pathways in data science and AI.",
+        "AI+Science Summer SchoolThe goal of this yearly program is to introduce a new generation of diverse interdisciplinary graduate students and researchers to the emerging field of AI+Science."
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Industry PartnershipsConnecting industry partners to groundbreaking data science research, emerging technologies, and talent acquisition opportunities at UChicago.",
+        "11th Hour Project Software and Data HubSoftware and data science for grantees of the 11th Hour Project, which serves nonprofits in energy, food and agriculture, human rights, and marine technology.",
+        "Community Data FellowsPairing students with local community organizations to leverage data and technology in service of their mission."
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Data Science for Social Impact NetworkA consortium of diverse higher education partners to broaden STEM participation and amplify social impact through data science.",
+        "Data4All High School WorkshopA program introducing Chicago high schoolers to data science and inspiring them to consider career pathways in data science and AI.",
+        "AI+Science Summer SchoolThe goal of this yearly program is to introduce a new generation of diverse interdisciplinary graduate students and researchers to the emerging field of AI+Science."
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Faculty, Leadership, & StaffResearch Advisory CommitteeAffiliated FacultyPostdoctoral Scholars",
+        "Faculty, Leadership, & StaffResearch Advisory CommitteeAffiliated FacultyPostdoctoral Scholars",
+        "Faculty, Leadership, & Staff",
+        "Research Advisory Committee",
+        "Affiliated Faculty",
+        "Postdoctoral Scholars"
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Faculty, Leadership, & StaffResearch Advisory CommitteeAffiliated FacultyPostdoctoral Scholars",
+        "Faculty, Leadership, & Staff",
+        "Research Advisory Committee",
+        "Affiliated Faculty",
+        "Postdoctoral Scholars"
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Faculty, Leadership, & Staff",
+        "Research Advisory Committee",
+        "Affiliated Faculty",
+        "Postdoctoral Scholars"
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "NewsUniversity of Chicago Wins Distinguished Laude Institute Moonshots Seed GrantUniversity of Chicago Data Science Institute Welcomes Millennium as New Industry Affiliate PartnerFrom Chips to Agents: UChicago Watches NVIDIA’s Vision for the Next Era of AIInsightsThe Time Constraints of AI Access Could Change How We ThinkWho Gets Hired, Paid, and Liked? Who Gets Credit? New Research Examines AI’s Role in Writing and the WorkplaceWhat If AI Scientists Could Talk to Each Other?EventsApr28Jorge Jaramillo (UChicago): Schmidt AI in Science Speaker SeriesApr29AICE Speaker Series: Baylor Fox-Kemper (Brown University)Apr29Data Science Seminar Series: Steve Veldman",
+        "NewsUniversity of Chicago Wins Distinguished Laude Institute Moonshots Seed GrantUniversity of Chicago Data Science Institute Welcomes Millennium as New Industry Affiliate PartnerFrom Chips to Agents: UChicago Watches NVIDIA’s Vision for the Next Era of AI",
+        "News",
+        "University of Chicago Wins Distinguished Laude Institute Moonshots Seed GrantUniversity of Chicago Data Science Institute Welcomes Millennium as New Industry Affiliate PartnerFrom Chips to Agents: UChicago Watches NVIDIA’s Vision for the Next Era of AI",
+        "InsightsThe Time Constraints of AI Access Could Change How We ThinkWho Gets Hired, Paid, and Liked? Who Gets Credit? New Research Examines AI’s Role in Writing and the WorkplaceWhat If AI Scientists Could Talk to Each Other?",
+        "Insights",
+        "The Time Constraints of AI Access Could Change How We ThinkWho Gets Hired, Paid, and Liked? Who Gets Credit? New Research Examines AI’s Role in Writing and the WorkplaceWhat If AI Scientists Could Talk to Each Other?",
+        "EventsApr28Jorge Jaramillo (UChicago): Schmidt AI in Science Speaker SeriesApr29AICE Speaker Series: Baylor Fox-Kemper (Brown University)Apr29Data Science Seminar Series: Steve Veldman",
+        "Events",
+        "Apr28Jorge Jaramillo (UChicago): Schmidt AI in Science Speaker SeriesApr29AICE Speaker Series: Baylor Fox-Kemper (Brown University)Apr29Data Science Seminar Series: Steve Veldman"
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "NewsUniversity of Chicago Wins Distinguished Laude Institute Moonshots Seed GrantUniversity of Chicago Data Science Institute Welcomes Millennium as New Industry Affiliate PartnerFrom Chips to Agents: UChicago Watches NVIDIA’s Vision for the Next Era of AI",
+        "News",
+        "University of Chicago Wins Distinguished Laude Institute Moonshots Seed GrantUniversity of Chicago Data Science Institute Welcomes Millennium as New Industry Affiliate PartnerFrom Chips to Agents: UChicago Watches NVIDIA’s Vision for the Next Era of AI",
+        "InsightsThe Time Constraints of AI Access Could Change How We ThinkWho Gets Hired, Paid, and Liked? Who Gets Credit? New Research Examines AI’s Role in Writing and the WorkplaceWhat If AI Scientists Could Talk to Each Other?",
+        "Insights",
+        "The Time Constraints of AI Access Could Change How We ThinkWho Gets Hired, Paid, and Liked? Who Gets Credit? New Research Examines AI’s Role in Writing and the WorkplaceWhat If AI Scientists Could Talk to Each Other?",
+        "EventsApr28Jorge Jaramillo (UChicago): Schmidt AI in Science Speaker SeriesApr29AICE Speaker Series: Baylor Fox-Kemper (Brown University)Apr29Data Science Seminar Series: Steve Veldman",
+        "Events",
+        "Apr28Jorge Jaramillo (UChicago): Schmidt AI in Science Speaker SeriesApr29AICE Speaker Series: Baylor Fox-Kemper (Brown University)Apr29Data Science Seminar Series: Steve Veldman"
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "News",
+        "University of Chicago Wins Distinguished Laude Institute Moonshots Seed GrantUniversity of Chicago Data Science Institute Welcomes Millennium as New Industry Affiliate PartnerFrom Chips to Agents: UChicago Watches NVIDIA’s Vision for the Next Era of AI"
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Insights",
+        "The Time Constraints of AI Access Could Change How We ThinkWho Gets Hired, Paid, and Liked? Who Gets Credit? New Research Examines AI’s Role in Writing and the WorkplaceWhat If AI Scientists Could Talk to Each Other?"
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Events",
+        "Apr28Jorge Jaramillo (UChicago): Schmidt AI in Science Speaker SeriesApr29AICE Speaker Series: Baylor Fox-Kemper (Brown University)Apr29Data Science Seminar Series: Steve Veldman"
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "SearchTo search this site, enter a search termarrow-right-largeSubmit",
+        "SearchTo search this site, enter a search termarrow-right-largeSubmit",
+        "SearchTo search this site, enter a search termarrow-right-largeSubmit"
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "SearchTo search this site, enter a search termarrow-right-largeSubmit",
+        "SearchTo search this site, enter a search termarrow-right-largeSubmit"
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "SearchTo search this site, enter a search termarrow-right-largeSubmit"
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "About",
+        "People",
+        "Research",
+        "Education",
+        "Outreach",
+        "News",
+        "Events",
+        "Jobs",
+        "Newsletter Archive",
+        "Physical Sciences Division",
+        "Nondiscrimination Statement",
+        "Accessibility",
+        "Contact"
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Newsletter Signup*",
+        "CommentsThis field is for validation purposes and should be left unchanged."
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "How to Apply",
+        "FAQs",
+        "Career Outcomes"
+      ]
+    }
+  ],
+  "cta_buttons": [],
+  "images": [
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2023/01/DSI_Logo_Color-2@1x.svg",
+      "alt": " Logo",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2023/01/DSI_Logo_Color@1x.svg",
+      "alt": " Logo",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2025/09/5460-S-University-273x179.jpg",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2021/08/data-science-newv2-900.jpeg",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2021/01/pexels-christina-morillo-1181472.jpg",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2023/10/1419-UC-Data-Science-Institute-Summit-2022-by-Colin-Lyons-scaled-e1699031887514-114x114.jpg",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2023/02/P1350919-114x114.jpg",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2026/04/Moonshots-ONE_seed-winner_Accelerating-Science_Actionable-AI-Weather-Forecasts-750x500.jpg",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2026/03/Millennium-Announcement-v2-1-750x500.png",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2026/04/IMG_3712-750x500.jpg",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2026/04/Screenshot-2026-04-21-at-12.52.20-PM-768x901-1-750x500.png",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2026/04/Screenshot-2026-04-22-at-9.57.49-AM.png",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2026/04/Agent4Science5-750x500.jpg",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2025/09/Jorge-Jaramillo-750x500.jpg",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2026/03/Baylorwake-750x500.jpg",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2025/12/Web-Thumbnail-750-x-500-px-7.png",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2023/06/iStock-1420942995-1380x475.jpg",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2023/06/iStock-480005632-750x380.jpg",
+      "alt": "In-Person Program Home",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2023/06/iStock-1481330207-750x380.jpg",
+      "alt": "Online Program Home",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2023/06/Campus-Summer-byJasonSmith-7618-750x380.jpg",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2023/06/iStock-480005626-750x480.jpg",
+      "alt": "How to Apply Home",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2023/06/iStock-1221734170-750x480.jpg",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2023/06/iStock-1323473044-750x480.jpg",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2026/04/Screenshot-2026-04-21-at-12.52.20-PM-768x901-1-750x500.png",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2026/04/Screenshot-2026-04-22-at-9.57.49-AM.png",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2026/04/uchicago-drone-shot-scaled-e1705944118795-2048x1154-1-750x500.jpg",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2026/04/image.png",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2026/04/Moonshots-ONE_seed-winner_Accelerating-Science_Actionable-AI-Weather-Forecasts-750x500.jpg",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2026/03/Millennium-Announcement-v2-1-750x500.png",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2026/04/Web-Thumbnail-750-x-500-px-10.jpg",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2026/04/IMG_3712-750x500.jpg",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2026/04/Agent4Science5-750x500.jpg",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2026/04/Chenhao-AI-Review-v1_2-1-750x500.jpg",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "src": "https://datascience.uchicago.edu/wp-content/uploads/2023/01/DSI_Logo_Color@1x.svg",
+      "alt": "",
+      "title": ""
+    }
+  ],
+  "tables": [],
+  "sections": [
+    {
+      "section_heading": "Programs",
+      "content_preview": "Programs Choose from full- and part-time options in our In-Person and Online programs. Apply today! In-Person Program The In-Person program, ideal for early career professionals, now includes a 2-year full-time option starting Autumn 2026—alongside the existing 12–15 month track for full- and part-t"
+    },
+    {
+      "section_heading": "Apply Today!",
+      "content_preview": "Apply Today! The application for entry is open! Prospective Online and In-Person students can apply by June 23, 2026, for full- and part-time study for Autumn 2026 entry. Start your application here ."
+    },
+    {
+      "section_heading": "How to Apply",
+      "content_preview": "How to Apply You have questions; we have answers. Whether you are just beginning your search or are ready to apply, we are here to help you take the next step. How to Apply"
+    },
+    {
+      "section_heading": "Industry Leading Faculty",
+      "content_preview": "Industry Leading Faculty UChicago’s Master’s in Applied Data Science program recruits industry leaders from across the country. Meet our instructors and learn how they are shaping the landscape of data science. Learn More"
+    },
+    {
+      "section_heading": "Data in Action - Capstone Projects",
+      "content_preview": "Data in Action - Capstone Projects Whether you are early in your career or more advanced, you will benefit from our real-world Capstone Experience. You will have the opportunity to help top companies across multiple sectors to solve real business problems. Sample Capstone Projects . Learn More"
+    },
+    {
+      "section_heading": "How UChicago’s MS in Applied Data Science Prepares Future Innovators",
+      "content_preview": "How UChicago’s MS in Applied Data Science Prepares Future Innovators Learn how the University of Chicago’s MS in Applied Data Science equips students with strong foundations in machine learning, real-world problem solving, and communication. Current students and alumni share how the curriculum prepa"
+    },
+    {
+      "section_heading": "Start Your Application",
+      "content_preview": "Start Your Application The application to be considered for Autumn 2026 enrollment is now open! The final application deadline for full- and part-time entrance in Autumn 2026 is June 23, 2026. The In-Person Program and the Online Program admit full- and part-time students for entrance in the autumn "
+    },
+    {
+      "section_heading": "Related News, Insights, and Past Events",
+      "content_preview": "Related News, Insights, and Past Events Paper Apr 22, 2026 The Time Constraints of AI Access Could Change How We Think Paper Apr 22, 2026 Who Gets Hired, Paid, and Liked? Who Gets Credit? New Research Examines AI’s Role in Writing and the Workplace Campus News Apr 14, 2026 University of Chicago Anno"
+    }
+  ]
+}
